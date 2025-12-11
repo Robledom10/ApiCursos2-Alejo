@@ -1,4 +1,3 @@
-// src/schemas/course.schema.ts
 import { z } from "zod";
 
 export const createCourseSchema = z.object({

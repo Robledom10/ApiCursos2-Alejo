@@ -1,4 +1,3 @@
-// src/schemas/enrollement.schema.ts
 import { z } from "zod";
 
 export const createEnrollementSchema = z.object({
